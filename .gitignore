@@ -1,0 +1,10 @@
+# Dados sensíveis e arquivos locais
+.env
+*.log
+*.pcap
+*.ova
+*.vdi
+*.vbox
+*.vbox-prev
+.DS_Store
+Thumbs.db
